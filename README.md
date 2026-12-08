@@ -8,6 +8,16 @@
 
 > A list of neat projects made in Poland
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save made-in-poland
+
+# Using yarn
+yarn add made-in-poland
+```
+
 ## Contents
 
 
