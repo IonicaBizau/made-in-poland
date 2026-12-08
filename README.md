@@ -46,9 +46,11 @@
 | 1198 | [@szwacz](https://github.com/szwacz)/[**electron-boilerplate**](https://github.com/szwacz/electron-boilerplate) | Boilerplate application for Electron runtime |  |
 | 846 | [@rezoner](https://github.com/rezoner)/[**unfinished-asteroids**](https://github.com/rezoner/unfinished-asteroids) | IT STARTS HERE ---> | [:arrow_upper_right:](https://github.com/rezoner/unfinished-asteroids/wiki) |
 | 591 | [@rezoner](https://github.com/rezoner)/[**CanvasQuery**](https://github.com/rezoner/CanvasQuery) | Canvas for 2d gamedevelopers. Out of box canvas, keyboard, mouse, events. | [:arrow_upper_right:](http://canvasquery.com) |
+| 509 | [@jcubic](https://github.com/jcubic)/[**lips**](https://github.com/jcubic/lips) | Scheme based powerful lisp interpreter in JavaScript | [:arrow_upper_right:](https://lips.js.org) |
 | 423 | [@medikoo](https://github.com/medikoo)/[**memoizee**](https://github.com/medikoo/memoizee) | Complete memoize/cache solution for JavaScript |  |
 | 398 | [@szwacz](https://github.com/szwacz)/[**sputnik**](https://github.com/szwacz/sputnik) | Desktop RSS Reader | [:arrow_upper_right:](http://sputnik.szwacz.com) |
 | 375 | [@medikoo](https://github.com/medikoo)/[**cli-color**](https://github.com/medikoo/cli-color) | Colors and formatting for the console |  |
+| 371 | [@jcubic](https://github.com/jcubic)/[**tagger**](https://github.com/jcubic/tagger) | Zero Dependency, Vanilla JavaScript Tag Editor |  |
 | 348 | [@medikoo](https://github.com/medikoo)/[**deferred**](https://github.com/medikoo/deferred) | Modular and fast Promises implementation for JavaScript |  |
 | 308 | [@medikoo](https://github.com/medikoo)/[**modules-webmake**](https://github.com/medikoo/modules-webmake) | Bundle CommonJS/Node.js modules for web browser |  |
 | 274 | [@rezoner](https://github.com/rezoner)/[**playground**](https://github.com/rezoner/playground) | Playground.js is a framework for your javascript based games. It gives you out-of-box access to essentials like mouse, keyboard, sound and well designed architecture that you can expand to your needs. |  |
@@ -91,6 +93,7 @@
 | 40 | [@oskarkrawczyk](https://github.com/oskarkrawczyk)/[**wtframework**](https://github.com/oskarkrawczyk/wtframework) | Check the JavaScript framework used on a website with just one click . The original WTFramework Bookmarklet | [:arrow_upper_right:](http://oskarkrawczyk.github.com/wtframework/) |
 | 39 | [@jcubic](https://github.com/jcubic)/[**leash**](https://github.com/jcubic/leash) | Browser Shell | [:arrow_upper_right:](http://leash.jcubic.pl/) |
 | 38 | [@michalbe](https://github.com/michalbe)/[**jsnews-client**](https://github.com/michalbe/jsnews-client) | :alien: Commandline client for JS News | [:arrow_upper_right:](http://github.com/michalbe/jsnews-client) |
+| 38 | [@jcubic](https://github.com/jcubic)/[**jquery.filebrowser**](https://github.com/jcubic/jquery.filebrowser) | File browser jQuery plugin |  |
 | 35 | [@mmalecki](https://github.com/mmalecki)/[**json-stream**](https://github.com/mmalecki/json-stream) | New line-delimeted JSON parser with a stream interface |  |
 | 34 | [@Idered](https://github.com/Idered)/[**esuna**](https://github.com/Idered/esuna) | Classy Front-End Framework | [:arrow_upper_right:](http://lab.idered.pl/esuna) |
 | 33 | [@oskarkrawczyk](https://github.com/oskarkrawczyk)/[**floom**](https://github.com/oskarkrawczyk/floom) | Floom – Image slideshow with a visible timer/progressbar and a funky blinds-like animation for MooTools |  |
@@ -103,6 +106,7 @@
 | 27 | [@piecioshka](https://github.com/piecioshka)/[**vanilla.js**](https://github.com/piecioshka/vanilla.js) | :palm_tree: Most famous JavaScript framework. |  |
 | 27 | [@mmalecki](https://github.com/mmalecki)/[**primus-redis-rooms**](https://github.com/mmalecki/primus-redis-rooms) | Redis plugin for Primus supporting rooms as provided by `primus-rooms` |  |
 | 27 | [@szwacz](https://github.com/szwacz)/[**nw-flash-trust**](https://github.com/szwacz/nw-flash-trust) | Run Flash plugins in NW.js or Electron |  |
+| 27 | [@jcubic](https://github.com/jcubic)/[**favloader**](https://github.com/jcubic/favloader) | Vanilla JavaScript library for loading animation in favicon | [:arrow_upper_right:](https://jcubic.github.io/favloader/) |
 | 25 | [@medikoo](https://github.com/medikoo)/[**path2**](https://github.com/medikoo/path2) | Modular and extended version of Node's path package |  |
 | 25 | [@LukaszWatroba](https://github.com/LukaszWatroba)/[**v-tabs**](https://github.com/LukaszWatroba/v-tabs) | Dynamic, flexible and accessible AngularJS tabs. | [:arrow_upper_right:](http://lukaszwatroba.github.io/v-tabs/) |
 | 24 | [@pwalczyszyn](https://github.com/pwalczyszyn)/[**brackets-livereload**](https://github.com/pwalczyszyn/brackets-livereload) | Livereload extension for Brackets |  |
@@ -836,6 +840,7 @@
 | 30 | [@wowo](https://github.com/wowo)/[**WowoNewsletterBundle**](https://github.com/wowo/WowoNewsletterBundle) | Newsletter Bundle for Symfony2 (with messages queuing in beanstalkd) |  |
 | 30 | [@l3l0](https://github.com/l3l0)/[**php-travis-client**](https://github.com/l3l0/php-travis-client) |  |  |
 | 26 | [@d4rky-pl](https://github.com/d4rky-pl)/[**kohana3-crud**](https://github.com/d4rky-pl/kohana3-crud) | Kohana 3.2 basic CRUD / scaffold |  |
+| 25 | [@jcubic](https://github.com/jcubic)/[**jsh.php**](https://github.com/jcubic/jsh.php) | Terminal like php shell (PHP+jQuery WebShell) |  |
 | 24 | [@psliwa](https://github.com/psliwa)/[**fluent-traversable**](https://github.com/psliwa/fluent-traversable) | Support for operating on collections and arrays by functional way. Inspired by guava's FluentIterable, java8 Stream framework and scala stuff. |  |
 | 21 | [@wowo](https://github.com/wowo)/[**WowoQueueBundle**](https://github.com/wowo/WowoQueueBundle) | The WowoQueueBundle provides unified method for use queue systems, like Beanstalkd, RabbitMQ, flat files,  database driven queues etc. |  |
 | 21 | [@nineinchnick](https://github.com/nineinchnick)/[**yii-nfy**](https://github.com/nineinchnick/yii-nfy) | A module for sending notifications and displaying them using web notifications and ajax polling. |  |

@@ -125,6 +125,12 @@
               "[:arrow_upper_right:](http://canvasquery.com)"
             ],
             [
+              "509",
+              "[@jcubic](https://github.com/jcubic)/[**lips**](https://github.com/jcubic/lips)",
+              "Scheme based powerful lisp interpreter in JavaScript",
+              "[:arrow_upper_right:](https://lips.js.org)"
+            ],
+            [
               "423",
               "[@medikoo](https://github.com/medikoo)/[**memoizee**](https://github.com/medikoo/memoizee)",
               "Complete memoize/cache solution for JavaScript",
@@ -140,6 +146,12 @@
               "375",
               "[@medikoo](https://github.com/medikoo)/[**cli-color**](https://github.com/medikoo/cli-color)",
               "Colors and formatting for the console",
+              ""
+            ],
+            [
+              "371",
+              "[@jcubic](https://github.com/jcubic)/[**tagger**](https://github.com/jcubic/tagger)",
+              "Zero Dependency, Vanilla JavaScript Tag Editor",
               ""
             ],
             [
@@ -395,6 +407,12 @@
               "[:arrow_upper_right:](http://github.com/michalbe/jsnews-client)"
             ],
             [
+              "38",
+              "[@jcubic](https://github.com/jcubic)/[**jquery.filebrowser**](https://github.com/jcubic/jquery.filebrowser)",
+              "File browser jQuery plugin",
+              ""
+            ],
+            [
               "35",
               "[@mmalecki](https://github.com/mmalecki)/[**json-stream**](https://github.com/mmalecki/json-stream)",
               "New line-delimeted JSON parser with a stream interface",
@@ -465,6 +483,12 @@
               "[@szwacz](https://github.com/szwacz)/[**nw-flash-trust**](https://github.com/szwacz/nw-flash-trust)",
               "Run Flash plugins in NW.js or Electron",
               ""
+            ],
+            [
+              "27",
+              "[@jcubic](https://github.com/jcubic)/[**favloader**](https://github.com/jcubic/favloader)",
+              "Vanilla JavaScript library for loading animation in favicon",
+              "[:arrow_upper_right:](https://jcubic.github.io/favloader/)"
             ],
             [
               "25",
@@ -4637,6 +4661,12 @@
               "26",
               "[@d4rky-pl](https://github.com/d4rky-pl)/[**kohana3-crud**](https://github.com/d4rky-pl/kohana3-crud)",
               "Kohana 3.2 basic CRUD / scaffold",
+              ""
+            ],
+            [
+              "25",
+              "[@jcubic](https://github.com/jcubic)/[**jsh.php**](https://github.com/jcubic/jsh.php)",
+              "Terminal like php shell (PHP+jQuery WebShell)",
               ""
             ],
             [
